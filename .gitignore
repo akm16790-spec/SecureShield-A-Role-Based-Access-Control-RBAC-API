@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+secure_shield.db
+security.log
+.env
+.venv/
+venv/
